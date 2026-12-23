@@ -8,3 +8,4 @@
 
 글꼴: 나눔고딕 (SIL Open Font License 1.1, `NanumGothic-OFL.txt`)
 효과음: Kenney Interface Sounds · Impact Sounds (CC0, kenney.nl)
+음악: Suno로 생성
